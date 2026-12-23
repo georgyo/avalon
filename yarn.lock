@@ -9120,12 +9120,12 @@ __metadata:
   linkType: hard
 
 "vuetify@npm:^4.3.3":
-  version: 4.3.3
-  resolution: "vuetify@npm:4.3.3"
+  version: 4.4.2
+  resolution: "vuetify@npm:4.4.2"
   dependencies:
     "@vuetify/v0": "npm:^1.2.3"
   peerDependencies:
-    typescript: ">=4.7"
+    typescript: ">=5.4"
     vite-plugin-vuetify: ">=2.1.0"
     vue: ^3.5.0 || ^3.6.0-0
     webpack-plugin-vuetify: ">=3.1.0"
@@ -9136,7 +9136,7 @@ __metadata:
       optional: true
     webpack-plugin-vuetify:
       optional: true
-  checksum: 10/4676dc1eaf37a3189d4a6d18e8908339e65b77fb5193b0fb828ac387845a153a7aa4c0ae43efef511fc30344ff7c003b059a18fb2456344133c32b1a319c41b7
+  checksum: 10/6d46e18aaa09d5111702831bd0c43f323c27c2ddcb201fa23a5a34c5222d04a9e8e2cdc9138c15f499db4c01f0f32181b0ccbdfcfe7e1432ee733dcc221c0d44
   languageName: node
   linkType: hard
 
