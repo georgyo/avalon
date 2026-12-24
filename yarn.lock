@@ -1344,11 +1344,11 @@ __metadata:
   linkType: hard
 
 "@hono/node-server@npm:^2.1.8":
-  version: 2.1.8
-  resolution: "@hono/node-server@npm:2.1.8"
+  version: 2.2.0
+  resolution: "@hono/node-server@npm:2.2.0"
   peerDependencies:
     hono: ^4 || ^5.0.0-0
-  checksum: 10/78b2b83352bd79880c5bc58bdcec3309037463ea637ac069399d255693752e7178cc1844981f07b25ef149384b5b089d6786ea0c89da36767958894ffe5a2d79
+  checksum: 10/e2351729e89847bae87c682a93175d8b94a41a2e44eff2a743d61025610c888c21d661a7a83d3bc781db3538128e1834929ac72a309ad7061d25940cb5809cc8
   languageName: node
   linkType: hard
 
